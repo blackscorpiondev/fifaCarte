@@ -1,70 +1,96 @@
-# Getting Started with Create React App
+# FIFA Cards
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Une application React qui affiche des cartes de joueurs de football célèbres avec leurs informations.
 
-## Available Scripts
+## Description
 
-In the project directory, you can run:
+FIFA Cards est une application web simple et élégante qui présente des cartes de joueurs de football célèbres. Chaque carte contient une photo du joueur, son nom, son équipe, sa nationalité, son numéro et son âge.
 
-### `npm start`
+## Fonctionnalités
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Affichage responsive des cartes de joueurs
+- Gestion des erreurs de chargement d'images
+- Animations subtiles au survol des cartes
+- Design moderne avec React Bootstrap
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Technologies utilisées
 
-### `npm test`
+- React 19.2.3
+- React Bootstrap 2.10.10
+- Bootstrap 5.3.8
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Installation et démarrage
 
-### `npm run build`
+### Prérequis
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js (version 14 ou supérieure)
+- npm ou yarn
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clonez ce dépôt sur votre machine locale :
+```
+git clone https://github.com/votre-utilisateur/fifa-cards.git
+```
 
-### `npm run eject`
+2. Accédez au répertoire du projet :
+```
+cd fifa-cards
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3. Installez les dépendances :
+```
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Démarrage
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Pour démarrer l'application en mode développement :
+```
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur pour voir l'application.
 
-## Learn More
+### Build de production
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Pour créer une version optimisée pour la production :
+```
+npm run build
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Structure du projet
 
-### Code Splitting
+```
+fifa-cards/
+├── public/
+│   ├── index.html
+│   └── ...
+├── src/
+│   ├── component/
+│   │   └── Player.js         # Composant pour une carte de joueur
+│   ├── App.css                # Styles spécifiques à l'application
+│   ├── App.js                 # Composant principal
+│   ├── PlayersList.js         # Liste des joueurs
+│   ├── players.js             # Données des joueurs
+│   └── index.js               # Point d'entrée
+└── package.json
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Contribuer
 
-### Analyzing the Bundle Size
+Les contributions sont les bienvenues ! Si vous souhaitez améliorer ce projet :
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+1. Fork ce dépôt
+2. Créez une branche pour votre fonctionnalité (`git checkout -b feature/nouvelle-fonctionnalite`)
+3. Committez vos modifications (`git commit -am 'Ajout d'une nouvelle fonctionnalité'`)
+4. Pushez vers la branche (`git push origin feature/nouvelle-fonctionnalite`)
+5. Créez une Pull Request
 
-### Making a Progressive Web App
+## Auteur
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+[Votre Nom] - [Votre Email] - [Votre Profil GitHub]
 
-### Advanced Configuration
+## Licence
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Ce projet est sous licence MIT - voir le fichier LICENSE pour plus de détails.

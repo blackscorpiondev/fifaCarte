@@ -1,23 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import PlayersList from "./PlayersList";
 
+/**
+ * Composant principal de l'application FIFA Cards
+ * Affiche le titre de l'application et la liste des joueurs
+ * @returns {JSX.Element} Le rendu du composant App
+ */
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {/* Titre principal de l'application */}
+      <h1 style={{ textAlign: "center", margin: "20px" }}>
+        FIFA Players Cards
+      </h1>
+      {/* Liste des joueurs de football */}
+      <PlayersList />
     </div>
   );
 }
